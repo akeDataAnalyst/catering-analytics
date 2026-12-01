@@ -1,0 +1,8 @@
+table_name,action,rows_affected,notes
+dim_flight,deduplicate_pk,5,Dropped 5 duplicate rows on 'flight_id'.
+fact_meal_order,deduplicate_pk,8,Dropped 8 duplicate rows on 'meal_order_id'.
+fact_meal_uplift,filter_orphan_flight,3,Removed 3 rows with unknown flight_id.
+fact_meal_consumption,filter_orphan_flight,3,Removed 3 rows with unknown flight_id.
+fact_flight,impute_passenger_count,6,Imputed missing passenger_count from aircraft capacity & load factor.
+fact_meal_uplift,clamp_negative_qty,4,"Clamped negative meal quantities to 0 across ['planned_meals', 'loaded_meals']."
+fact_cost,normalize_currency_aed,9,Converted USD/EUR rows to AED and standardized currency='AED'.

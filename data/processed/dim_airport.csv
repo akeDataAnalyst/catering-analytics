@@ -1,0 +1,7 @@
+airport_id,iata_code,airport_name,city,country,region
+AP01,DXB,Dubai International,Dubai,UAE,Middle East
+AP02,LHR,London Heathrow,London,United Kingdom,Europe
+AP03,FRA,Frankfurt Airport,Frankfurt,Germany,Europe
+AP04,BAH,Bahrain International,Manama,Bahrain,GCC
+AP05,BOM,Chhatrapati Shivaji Maharaj Intl,Mumbai,India,South Asia
+AP06,SIN,Singapore Changi,Singapore,Singapore,Asia Pacific

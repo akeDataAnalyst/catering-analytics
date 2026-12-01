@@ -1,0 +1,8 @@
+menu_item_id,menu_code,menu_name,cabin_code,meal_code,standard_cost_aed,shelf_life_hours
+MN01,J-INTL-01,Herb Roasted Lamb & Saffron Rice,J,REG,48.0,36
+MN02,Y-REG-01,Spiced Chicken & Basmati Tray,Y,REG,18.5,36
+MN03,F-LUX-01,Wagyu Tenderloin & Truffle Jus,F,REG,95.0,24
+MN04,SP-VGML-01,Mediterranean Quinoa & Chickpea Bowl,Y,VGML,22.0,30
+MN05,SP-GFML-01,Grilled Salmon & Steamed Greens,J,GFML,52.0,24
+MN06,SP-HNML-01,Masala Chicken & Jeera Pilaf,Y,HNML,20.5,30
+MN07,SP-CHML-01,Mini Pasta & Fruit Cup Box,Y,CHML,19.0,30

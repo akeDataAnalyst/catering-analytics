@@ -1,0 +1,110 @@
+{
+  "metadata": {
+    "platform": "EKFC Catering Performance and Cost Analytics Platform",
+    "database": "ekfc_catering.duckdb",
+    "currency": "AED",
+    "data_origin": "Simulated airline catering operational dataset (non-confidential)"
+  },
+  "kpis": [
+    {
+      "kpi_id": "EKFC-KPI-01",
+      "name": "Meal Demand MAPE",
+      "domain": "Demand Forecasting",
+      "sql_formula": "AVG(ABS(actual_meals - forecast_meals) / NULLIF(actual_meals, 0)) * 100",
+      "target": 8.0,
+      "unit": "%",
+      "direction": "lower_is_better",
+      "owner": "Demand Planning Lead"
+    },
+    {
+      "kpi_id": "EKFC-KPI-02",
+      "name": "Meal Forecast Bias",
+      "domain": "Demand Forecasting",
+      "sql_formula": "AVG((forecast_meals - actual_meals) / NULLIF(actual_meals, 0)) * 100",
+      "target": 0.0,
+      "unit": "%",
+      "direction": "closer_to_zero",
+      "owner": "Demand Planning Lead"
+    },
+    {
+      "kpi_id": "EKFC-KPI-03",
+      "name": "Uplift Accuracy",
+      "domain": "Meal Uplift",
+      "sql_formula": "(SUM(loaded_meals) / NULLIF(SUM(planned_meals), 0)) * 100",
+      "target": 99.0,
+      "unit": "%",
+      "direction": "closer_to_100",
+      "owner": "Flight Catering Operations"
+    },
+    {
+      "kpi_id": "EKFC-KPI-04",
+      "name": "Meal Consumption Rate",
+      "domain": "Meal Uplift & Waste",
+      "sql_formula": "(SUM(consumed_meals) / NULLIF(SUM(loaded_meals), 0)) * 100",
+      "target": 82.0,
+      "unit": "%",
+      "direction": "higher_is_better",
+      "owner": "Cabin & Galley Analytics"
+    },
+    {
+      "kpi_id": "EKFC-KPI-05",
+      "name": "Meal Waste Rate",
+      "domain": "Waste & Returns",
+      "sql_formula": "(SUM(discarded_meals) / NULLIF(SUM(loaded_meals), 0)) * 100",
+      "target": 6.5,
+      "unit": "%",
+      "direction": "lower_is_better",
+      "owner": "Sustainability & Waste Control"
+    },
+    {
+      "kpi_id": "EKFC-KPI-06",
+      "name": "Cost per Meal",
+      "domain": "Catering Cost",
+      "sql_formula": "SUM(total_catering_cost_aed) / NULLIF(SUM(loaded_meals), 0)",
+      "target": 24.5,
+      "unit": "AED",
+      "direction": "lower_is_better",
+      "owner": "Catering Finance Controller"
+    },
+    {
+      "kpi_id": "EKFC-KPI-07",
+      "name": "Special-Meal Fulfilment Rate",
+      "domain": "Special Meals",
+      "sql_formula": "(SUM(fulfilled_special_meals) / NULLIF(SUM(ordered_special_meals), 0)) * 100",
+      "target": 99.5,
+      "unit": "%",
+      "direction": "higher_is_better",
+      "owner": "Special Meals & Dietary Ops"
+    },
+    {
+      "kpi_id": "EKFC-KPI-08",
+      "name": "Meals per Labour Hour",
+      "domain": "Labour Productivity",
+      "sql_formula": "SUM(meals_produced) / NULLIF(SUM(total_labour_hours), 0)",
+      "target": 26.0,
+      "unit": "meals/hr",
+      "direction": "higher_is_better",
+      "owner": "Kitchen Production Manager"
+    },
+    {
+      "kpi_id": "EKFC-KPI-09",
+      "name": "Overtime Share",
+      "domain": "Labour Productivity",
+      "sql_formula": "(SUM(overtime_hours) / NULLIF(SUM(total_labour_hours), 0)) * 100",
+      "target": 8.0,
+      "unit": "%",
+      "direction": "lower_is_better",
+      "owner": "Kitchen Production Manager"
+    },
+    {
+      "kpi_id": "EKFC-KPI-10",
+      "name": "On-Time Uplift Loading Rate",
+      "domain": "Operational Turnaround Risk",
+      "sql_formula": "(COUNT(*) FILTER (WHERE on_time_loading_flag = TRUE) * 100.0) / NULLIF(COUNT(*), 0)",
+      "target": 98.5,
+      "unit": "%",
+      "direction": "higher_is_better",
+      "owner": "Ramp & Dispatch Lead"
+    }
+  ]
+}

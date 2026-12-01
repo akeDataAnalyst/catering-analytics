@@ -1,0 +1,11 @@
+table_name,rule_id,severity,issue_type,affected_rows,sample_keys,description
+dim_flight,DQ-DUP-PK,HIGH,Duplicate Primary Key,5,"FL00001, FL00002, FL00003, FL00004, FL00005",Duplicate values detected in primary key 'flight_id'.
+dim_flight,DQ-DUP-ROW,MEDIUM,Exact Duplicate Row,5,"FL00001, FL00002, FL00003, FL00004, FL00005",Identical multi-column records found.
+fact_meal_order,DQ-DUP-PK,HIGH,Duplicate Primary Key,8,"MO0000001, MO0000002, MO0000003, MO0000004, MO0000005",Duplicate values detected in primary key 'meal_order_id'.
+fact_meal_order,DQ-DUP-ROW,MEDIUM,Exact Duplicate Row,8,"MO0000001, MO0000002, MO0000003, MO0000004, MO0000005",Identical multi-column records found.
+fact_flight,DQ-NULL-PAX,HIGH,Missing / Non-Positive Passenger Count,6,"FL00001, FL00002, FL00003, FL00004, FL00005",Flight records missing passenger_count or containing <= 0 passengers.
+fact_meal_uplift,DQ-NEG-QTY,HIGH,Negative Meal Quantity,4,"UP0000001, UP0000002, UP0000003, UP0000004","Negative meal counts found across ['planned_meals', 'loaded_meals']."
+fact_meal_uplift,DQ-ORPHAN-FLT,HIGH,Orphaned Flight ID,3,"UP0000005, UP0000006, UP0000007",Record references a flight_id absent from dim_flight.
+fact_meal_consumption,DQ-ORPHAN-FLT,HIGH,Orphaned Flight ID,3,"MC0000001, MC0000002, MC0000003",Record references a flight_id absent from dim_flight.
+fact_cost,DQ-CURR-AED,MEDIUM,Non-AED Currency Code,9,"CT0000001, CT0000002, CT0000003, CT0000004, CT0000005",Cost rows recorded in USD/EUR instead of AED.
+fact_meal_uplift,DQ-LATE-UPLIFT,MEDIUM,Late / Post-Cutoff Uplift,3,"UP0000008, UP0000009, UP0000010",Uplift recorded with cutoff_minutes <= 0 indicating late arrival/dispatch.

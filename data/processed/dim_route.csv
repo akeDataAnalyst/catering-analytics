@@ -1,0 +1,7 @@
+route_id,origin_iata,destination_iata,route_code,haul_type,flight_band,distance_km
+RT01,DXB,LHR,DXB-LHR,Long-Haul,Day,5476
+RT02,DXB,LHR,DXB-LHR-N,Long-Haul,Late-Night,5476
+RT03,DXB,FRA,DXB-FRA,Medium-Haul,Day,4842
+RT04,DXB,BAH,DXB-BAH,Short-Haul,Evening,484
+RT05,DXB,BOM,DXB-BOM,Short-Haul,Late-Night,1931
+RT06,DXB,SIN,DXB-SIN,Long-Haul,Late-Night,5844

@@ -1,0 +1,5 @@
+supplier_id,supplier_name,supply_category,origin_country,lead_time_days,contract_tier
+SP01,Al Rawabi Poultry & Proteins,Proteins,UAE,2,Tier-1
+SP02,Gulf Fresh Produce Co.,Fresh Produce,UAE,1,Tier-1
+SP03,Emirates Specialty Bakery,Bakery & Dry Goods,UAE,2,Tier-2
+SP04,Nordic Cold-Chain Provisions,Specialty & Seafood,Norway,5,Tier-2

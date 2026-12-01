@@ -1,0 +1,4 @@
+scenario,current_discarded_meals,revised_discarded_meals,saved_meals,waste_cost_savings_aed,avg_service_level_pct
+"Conservative (LHR Biz 1.06, Late-Night 0.98, Short-Econ 0.99)",21526,19752,1774,42238.68,99.74
+"Balanced Target (LHR Biz 1.04, Late-Night 0.96, Short-Econ 0.98)",21526,18081,3445,80016.77,99.11
+"Aggressive Trim (LHR Biz 1.02, Late-Night 0.94, Short-Econ 0.96)",21526,16237,5289,118228.12,98.25

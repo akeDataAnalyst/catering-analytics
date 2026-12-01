@@ -1,0 +1,5 @@
+cost_centre_id,cost_centre_code,cost_centre_name,department,location_hub
+CC01,CC-HOT-01,Hot Kitchen & Galley Prep,Food Production,DXB Hub
+CC02,CC-SPML-02,Special Meals Unit,Dietary & Special Ops,DXB Hub
+CC03,CC-ASSY-03,Tray Assembly & Chilling,Assembly & Cold Chain,DXB Hub
+CC04,CC-RAMP-04,High-Loader & Ramp Dispatch,Ramp Logistics,DXB Hub

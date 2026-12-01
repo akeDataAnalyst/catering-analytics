@@ -1,0 +1,6 @@
+meal_type_id,meal_code,meal_name,is_special_meal,dietary_category
+MT01,REG,Regular Cabin Meal,False,Standard
+MT02,VGML,Vegetarian Vegan Meal,True,Plant-Based
+MT03,GFML,Gluten-Free Meal,True,Medical / Allergen
+MT04,HNML,Hindu Non-Vegetarian Meal,True,Religious
+MT05,CHML,Child Meal,True,Child

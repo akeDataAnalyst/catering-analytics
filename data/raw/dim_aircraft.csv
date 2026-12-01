@@ -1,0 +1,5 @@
+aircraft_id,aircraft_type,body_type,seat_capacity,galley_zone_count
+AC01,A380-800,Wide-Body,489,6
+AC02,B777-300ER,Wide-Body,354,5
+AC03,B737-MAX8,Narrow-Body,166,2
+AC04,A350-900,Wide-Body,312,4

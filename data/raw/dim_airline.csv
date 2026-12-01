@@ -1,0 +1,5 @@
+airline_id,airline_code,airline_name,alliance,service_tier
+AL01,EK,Emirates,None,Full-Service Global
+AL02,FZ,flydubai,None,Hybrid / Regional
+AL03,LH,Lufthansa,Star Alliance,Full-Service International
+AL04,AF,Air France,SkyTeam,Full-Service International
